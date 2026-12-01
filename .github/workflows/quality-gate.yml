@@ -10,9 +10,9 @@ on:
       - master
 
 jobs:
-  environment: Stage
   code-analysis:
     runs-on: ubuntu-latest
+    environment: Stage
     steps:
       - name: Checkout code
         uses: actions/checkout@v7.0.0
