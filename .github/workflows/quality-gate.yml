@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@v7.0.0
 
       - name: Run AccuKnox Code Analysis
-        uses: accuknox/accuknox-code-analysis@v1.0.2
+        uses: accuknox/accuknox-code-analysis@latest
         with:
           scan_type: "sast, sca, secret, iac, ml, sbom"
 
