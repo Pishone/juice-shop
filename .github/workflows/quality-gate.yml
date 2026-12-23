@@ -35,5 +35,5 @@ jobs:
 
           # SBOM – image or filesystem (project_name required)
           sbom_scan_type: "image"
-          sbom_image_ref: "juiceshop:notlatest"
+          sbom_image_ref: "juiceshop:latest"
           sbom_project_name: "Juice Shop"
