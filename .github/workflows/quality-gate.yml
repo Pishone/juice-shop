@@ -34,6 +34,6 @@ jobs:
           upload_artifact: true
 
           # SBOM – image or filesystem (project_name required)
-          sbom_scan_type: "image"
-          sbom_image_ref: "juiceshop:latest"
-          sbom_project_name: "Juice Shop"
+          sbom_scan_type: "filesystem"
+          sbom_scan_path: "."
+          sbom_project_name: "Juice Shop 2"
